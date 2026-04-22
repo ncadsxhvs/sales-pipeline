@@ -1,0 +1,5 @@
+.env
+contacts.csv
+unsubscribe_list.csv
+__pycache__/
+*.pyc
